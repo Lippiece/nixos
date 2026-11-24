@@ -14,13 +14,13 @@
 }:
 stdenv.mkDerivation {
   pname = "mpc-qt";
-  version = "unstable-2026-11-18";
+  version = "unstable-2026-11-23";
 
   src = fetchFromGitHub {
     owner = "mpc-qt";
     repo = "mpc-qt";
-    rev = "7478c33304f1e5735d0c106f2d283d89037fa995";
-    sha256 = "0r6p3y3gzgp1axqdlzhrvvfwa7c26962pb7g25r0lqmc60p3br8s";
+    rev = "9cc1b59d914cf709a9196df1b5ca23ad4f2d5132";
+    sha256 = "0x3m513fhxpmwjmkc8qiaydmm8lnsdnslic9hr3iiqx4sbiv3na6";
   };
 
   nativeBuildInputs = [
