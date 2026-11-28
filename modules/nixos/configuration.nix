@@ -175,10 +175,8 @@ in {
       kdePackages.kaccounts-providers
       kdePackages.kaccounts-integration
       kdePackages.accounts-qt
-      kdePackages.korganizer
       kdePackages.kdepim-addons
       kdePackages.signond
-      kdePackages.kontact
       kdePackages.akonadi
       kdePackages.qtwebengine
       sqlite
@@ -261,7 +259,6 @@ in {
     };
     kde-pim = {
       enable = true;
-      merkuro = true;
     };
     msmtp = {
       enable = true;

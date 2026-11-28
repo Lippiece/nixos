@@ -352,6 +352,11 @@ in {
         pkgs.kdePackages.plasma-browser-integration
       ];
     };
+
+    thunderbird = {
+      enable = true;
+      languagePacks = ["en-GB" "en-US"];
+    };
   };
 
   xdg = {
