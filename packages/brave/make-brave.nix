@@ -294,12 +294,6 @@ in
       '';
       sourceProvenance = with lib.sourceTypes; [binaryNativeCode];
       license = lib.licenses.mpl20;
-      maintainers = with lib.maintainers; [
-        uskudnik
-        jefflabonte
-        nasirhm
-        buckley310
-      ];
       platforms = [
         "aarch64-linux"
         "x86_64-linux"

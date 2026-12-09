@@ -48,6 +48,20 @@
           ;
       };
       modules = [
+        {
+          nixpkgs.overlays = [
+            (final: prev: {
+              inherit
+                (prev.lixPackageSets.latest)
+                nix-update
+                nixpkgs-review
+                nix-eval-jobs
+                nix-fast-build
+                colmena
+                ;
+            })
+          ];
+        }
         # My configuration
         ./modules/nixos/configuration.nix
         ./modules/nixos/persistence.nix

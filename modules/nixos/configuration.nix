@@ -320,7 +320,7 @@ in {
             udev
 
             freetype.out
-            libz.out
+            zlib.out
           ];
       };
     };

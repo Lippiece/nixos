@@ -30,7 +30,7 @@ in
         glib
 
         freetype.out
-        libz.out
+        zlib.out
       ];
     runScript = "/home/lippiece/.config/nixos/packages/catapult/Dabdoob-linux.x86_64";
   }

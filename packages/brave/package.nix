@@ -5,12 +5,12 @@
   ...
 } @ args: let
   pname = "brave";
-  version = "1.97.29";
+  version = "1.103.21";
 
   allArchives = {
     x86_64-linux = {
       url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-browser-nightly_${version}_amd64.deb";
-      hash = "sha256-qrW1PSTQU2B22VUZqSpk5hXT872ZFVLNYw5e7DzaefI=";
+      hash = "sha256-yTHJN+QcHXXO87li3BfAx0Afv/xKgCiV31ci59RqD7E=";
     };
   };
 
