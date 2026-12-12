@@ -19,6 +19,10 @@
       url = "github:nix-community/flake-firefox-nightly";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    brave-previews = {
+      url = "github:drishal/brave-browser-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     # Helpers
     impermanence = {

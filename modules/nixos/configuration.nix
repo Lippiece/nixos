@@ -43,7 +43,6 @@ in {
       enable = true;
       pulse.enable = true;
       alsa.enable = true;
-      jack.enable = true;
       extraConfig.pipewire."virtual-combine-all-sinks" = {
         "context.modules" = [
           {
@@ -142,7 +141,7 @@ in {
     sessionVariables = {
       LIBVA_DRIVER_NAME = "iHD";
       EDITOR = "nvim";
-      BROWSER = "firefox-nightly";
+      BROWSER = "brave";
       MANPAGER = "nvim +Man!";
       SHELL = lib.getExe pkgs.elvish;
       # use less with wraps for journalctl
@@ -350,10 +349,8 @@ in {
   networking = {
     hostName = "mothership";
     extraHosts = ''
-      192.168.0.1         mwlogin.net
-
-      192.168.0.100       cumulonimbus lipcloud.ydns.eu lipsearch.lippiece.cc warden.lippiece.cc lipgit.lippiece.cc lipguard.lippiece.cc continuwuity.lippiece.cc lippiece.cc liprss.lippiece.cc matrixrtc.lippiece.cc roundcube.lippiece.cc spindle.lippiece.cc tangled.lippiece.cc warden.lippiece.cc
-      192.168.10.100      cumulonimbus lipcloud.ydns.eu lipsearch.lippiece.cc warden.lippiece.cc lipgit.lippiece.cc lipguard.lippiece.cc continuwuity.lippiece.cc lippiece.cc liprss.lippiece.cc matrixrtc.lippiece.cc roundcube.lippiece.cc spindle.lippiece.cc tangled.lippiece.cc warden.lippiece.cc
+      192.168.0.100       cumulonimbus
+      192.168.10.100      cumulonimbus
 
       192.168.0.201       yuos
       192.168.10.201      yuos

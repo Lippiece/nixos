@@ -71,7 +71,7 @@ in {
     # mpc-qt
     kdePackages.filelight
     kitty
-    (pkgs.callPackage ../../packages/brave/package.nix {})
+    inputs.brave-previews.packages.${stdenv.hostPlatform.system}.brave-nightly
 
     # # Plasma
     geoclue2
@@ -218,7 +218,7 @@ in {
   home.sessionVariables = {
     LIBVA_DRIVER_NAME = "iHD";
     EDITOR = "nvim";
-    BROWSER = "firefox-nightly";
+    BROWSER = "brave";
     MANPAGER = "nvim +Man!";
     SHELL = lib.getExe pkgs.elvish;
   };
