@@ -374,7 +374,7 @@ in {
 
   system = {
     autoUpgrade = {
-      flake = inputs.self.outPath;
+      flake = "/home/lippiece/.config/nixos";
       flags = [
         "--print-build-logs"
         "--commit-lock-file"
