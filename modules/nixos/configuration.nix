@@ -495,9 +495,15 @@ in {
   systemd = {
     services = {
       nixos-upgrade = {
-        serviceConfig.EnvironmentFile = "/home/lippiece/.config/nixos/.env";
-        serviceConfig.WorkingDirectory = "/home/lippiece/.config/nixos";
-        serviceConfig.ExecStartPre = ["/run/current-system/sw/bin/nix flake update"];
+        serviceConfig = {
+          EnvironmentFile = "/home/lippiece/.config/nixos/.env";
+          WorkingDirectory = "/home/lippiece/.config/nixos";
+          ExecStartPre = ["/run/current-system/sw/bin/nix flake update --commit-lock-file"];
+          MemoryHigh = ["2048M"];
+          CPUWeight = ["20"];
+          CPUQuota = ["60%"];
+          IOWeight = ["20"];
+        };
         unitConfig = {
           After = ["dnsproxy.service"];
           Wants = ["dnsproxy.service"];
