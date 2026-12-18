@@ -495,6 +495,12 @@ in {
   systemd = {
     services = {
       nixos-upgrade = {
+        environment = {
+          GIT_AUTHOR_NAME = "NixOS Updater";
+          GIT_AUTHOR_EMAIL = "nixos-updater@localhost";
+          GIT_COMMITTER_NAME = "NixOS Updater";
+          GIT_COMMITTER_EMAIL = "nixos-updater@localhost";
+        };
         serviceConfig = {
           EnvironmentFile = "/home/lippiece/.config/nixos/.env";
           WorkingDirectory = "/home/lippiece/.config/nixos";
