@@ -88,6 +88,7 @@ in {
     })
     # prismlauncher
     rimsort
+    (pkgs.callPackage ../../packages/rimstack/package.nix {})
 
     # # m-siq
     # lmms

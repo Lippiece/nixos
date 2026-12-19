@@ -1,4 +1,6 @@
-{pkgs ? import <nixpkgs> {}}: let
+{
+  pkgs ? import <nixpkgs> {},
+}: let
   inherit (pkgs) buildFHSEnv;
 in
   buildFHSEnv {
