@@ -87,7 +87,7 @@ in {
       removeWarningPopup = true;
     })
     # prismlauncher
-    rimsort
+    # rimsort
     (pkgs.callPackage ../../packages/rimstack/package.nix {})
 
     # # m-siq
